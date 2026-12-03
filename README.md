@@ -1,4 +1,4 @@
-# 🚀 Tata Electronics – GCP Landing Zone (Terraform)
+# GCP Landing Zone (Terraform)
 
 This repository contains a **fully automated Terraform setup** to deploy a complete **Google Cloud Landing Zone**.
 
